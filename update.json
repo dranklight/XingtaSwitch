@@ -1,0 +1,33 @@
+{
+ "schema": 2,
+ "app": "星塔小开关",
+ "updatedAt": "2026-12-23 22:17:03",
+ "releases": [
+  {
+   "packVersion": "2.3.0_2612221755",
+   "gameVersion": "2.3.0",
+   "resVersion": "2612221755",
+   "fileName": "StellaSwitch_pack_2.3.0_2612221755.zip",
+   "size": 1901995855,
+   "md5": "7371f14090018fa6444c3074abf090e1",
+   "count": 137,
+   "builtAt": "2026-12-23 17:51:18",
+   "uploadedAt": "2026-12-23 21:44:03",
+   "notes": "适配国服 2.3.0（137 个文件，游戏 2.3.0 / RES 2612221755）。下载 zip 后在 App 首页点「导入适配包」选中它，再点「一键安装小开关」。",
+   "mirrors": {
+    "quark": {
+     "url": "https://pan.quark.cn/s/f7d4f044a349",
+     "code": "",
+     "folder": "/星塔小开关/适配包",
+     "file": "StellaSwitch_pack_2.3.0_2612221755.zip",
+     "size": 1901995855,
+     "md5": "7371f14090018fa6444c3074abf090e1",
+     "uploadedAt": "2026-12-23 21:44:03",
+     "linkStatus": "ok",
+     "linkCheckedAt": "2026-12-23 22:02:59",
+     "expire": "永久"
+    }
+   }
+  }
+ ]
+}
