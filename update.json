@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "app": "星塔小开关",
- "updatedAt": "2026-12-24 14:53:59",
+ "updatedAt": "2026-12-24 14:55:24",
  "releases": [
   {
    "packVersion": "2.3.0_2612221755",
@@ -51,7 +51,7 @@
   "versionCode": 15,
   "appFile": "星塔小开关_v1.9.0.apk",
   "appSize": 153531,
-  "appSha256": "de341e9cf7783c79f7c84bdc666fff6ec567ab616851c00b60ece24b7f6ece96",
+  "appSha256": "b0f88bc7e4c55d2e903c20e05f5550b2d3ebf2ee3d1a9105f6ccbaf4af41abcb",
   "packVersion": "2.3.0_2612221755",
   "gameVersion": "2.3.0",
   "resVersion": "2612221755",
@@ -67,10 +67,10 @@
   "folder": "/星塔小开关/分发/星塔小开关_v1.9.0_2.3.0_2612221755",
   "shareType": "folder",
   "expire": "永久",
-  "uploadedAt": "2026-12-24 14:52:34",
+  "uploadedAt": "2026-12-24 14:55:21",
   "notes": "2026-12-24 首版分发：App v1.9.0 + 适配包 2.3.0（国服 2.3.0 · 137 个文件）。新用户装好 APK 后按「首次使用引导」3 步完成下载、导入与安装。",
   "linkStatus": "ok",
-  "linkCheckedAt": "2026-12-24 14:52:35"
+  "linkCheckedAt": "2026-12-24 14:55:22"
  },
  "dists": [
   {
@@ -79,7 +79,7 @@
    "versionCode": 15,
    "appFile": "星塔小开关_v1.9.0.apk",
    "appSize": 153531,
-   "appSha256": "de341e9cf7783c79f7c84bdc666fff6ec567ab616851c00b60ece24b7f6ece96",
+   "appSha256": "b0f88bc7e4c55d2e903c20e05f5550b2d3ebf2ee3d1a9105f6ccbaf4af41abcb",
    "packVersion": "2.3.0_2612221755",
    "gameVersion": "2.3.0",
    "resVersion": "2612221755",
@@ -95,10 +95,10 @@
    "folder": "/星塔小开关/分发/星塔小开关_v1.9.0_2.3.0_2612221755",
    "shareType": "folder",
    "expire": "永久",
-   "uploadedAt": "2026-12-24 14:52:34",
+   "uploadedAt": "2026-12-24 14:55:21",
    "notes": "2026-12-24 首版分发：App v1.9.0 + 适配包 2.3.0（国服 2.3.0 · 137 个文件）。新用户装好 APK 后按「首次使用引导」3 步完成下载、导入与安装。",
    "linkStatus": "ok",
-   "linkCheckedAt": "2026-12-24 14:52:35"
+   "linkCheckedAt": "2026-12-24 14:55:22"
   }
  ]
 }
