@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "app": "星塔小开关",
- "updatedAt": "2026-12-24 14:02:42",
+ "updatedAt": "2026-12-24 14:05:51",
  "releases": [
   {
    "packVersion": "2.3.0_2612221755",
@@ -33,16 +33,16 @@
  "appUpdate": {
   "latestVersion": "1.8.0",
   "versionCode": 14,
-  "url": "https://pan.quark.cn/s/a62d88bbddf4",
+  "url": "https://pan.quark.cn/s/f2c66ce7f8fa",
   "code": "NML2",
   "folder": "/星塔小开关/适配包/App",
   "file": "StellaSoraSwitch_v1.8.0.apk",
   "size": 145263,
-  "sha256": "92d9e5fc57018dea3e0328b502e8fc1884daa3fa4f2b925e98b9e00ba2350742",
-  "uploadedAt": "2026-12-24 14:02:41",
+  "sha256": "5d8a8bd6d8a705a1373b3c834861b30f24a0fe91157bbe3f740fb9a97222e41a",
+  "uploadedAt": "2026-12-24 14:05:50",
   "notes": "星塔小开关 App v1.8.0 安装包。下载后在手机上打开安装（覆盖安装即可，数据不丢）。",
   "linkStatus": "ok",
-  "linkCheckedAt": "2026-12-24 14:02:41",
+  "linkCheckedAt": "2026-12-24 14:05:50",
   "expire": "永久"
  }
 }
