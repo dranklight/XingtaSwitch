@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "app": "星塔小开关",
- "updatedAt": "2026-12-24 14:11:22",
+ "updatedAt": "2026-12-24 14:52:37",
  "releases": [
   {
    "packVersion": "2.3.0_2612221755",
@@ -24,25 +24,81 @@
      "md5": "7371f14090018fa6444c3074abf090e1",
      "uploadedAt": "2026-12-24 13:58:23",
      "linkStatus": "ok",
-     "linkCheckedAt": "2026-12-24 13:58:23",
+     "linkCheckedAt": "2026-12-24 14:38:32",
      "expire": "永久"
     }
    }
   }
  ],
  "appUpdate": {
-  "latestVersion": "1.8.0",
-  "versionCode": 14,
-  "url": "https://pan.quark.cn/s/de7512adbba8",
-  "code": "NML2",
+  "latestVersion": "1.9.0",
+  "versionCode": 15,
+  "url": "https://pan.quark.cn/s/59cae4695eaf",
+  "code": "S462",
   "folder": "/星塔小开关/适配包/App",
-  "file": "StellaSoraSwitch_v1.8.0.apk",
-  "size": 145263,
-  "sha256": "a7d8d8a0dc3aba0e2d1b6e28ff3773794af730e38156fd32d993cff83a600e1c",
-  "uploadedAt": "2026-12-24 14:11:22",
-  "notes": "星塔小开关 App v1.8.0 安装包。下载后在手机上打开安装（覆盖安装即可，数据不丢）。",
+  "file": "StellaSoraSwitch_v1.9.0.apk",
+  "size": 153531,
+  "sha256": "de341e9cf7783c79f7c84bdc666fff6ec567ab616851c00b60ece24b7f6ece96",
+  "uploadedAt": "2026-12-24 14:52:40",
+  "notes": "星塔小开关 App v1.9.0 安装包。下载后在手机上打开安装（覆盖安装即可，数据不丢）。",
   "linkStatus": "ok",
-  "linkCheckedAt": "2026-12-24 14:11:22",
+  "linkCheckedAt": "2026-12-24 14:52:40",
   "expire": "永久"
- }
+ },
+ "dist": {
+  "name": "星塔小开关_v1.9.0_2.3.0_2612221755",
+  "appVersion": "1.9.0",
+  "versionCode": 15,
+  "appFile": "星塔小开关_v1.9.0.apk",
+  "appSize": 153531,
+  "appSha256": "de341e9cf7783c79f7c84bdc666fff6ec567ab616851c00b60ece24b7f6ece96",
+  "packVersion": "2.3.0_2612221755",
+  "gameVersion": "2.3.0",
+  "resVersion": "2612221755",
+  "packFile": "StellaSwitch_pack_2.3.0_2612221755.zip",
+  "packSize": 1901995855,
+  "packMd5": "7371f14090018fa6444c3074abf090e1",
+  "count": 137,
+  "deltaFile": "",
+  "fileCount": 4,
+  "size": 1902153146,
+  "url": "https://pan.quark.cn/s/b12e160a28a0",
+  "code": "S462",
+  "folder": "/星塔小开关/分发/星塔小开关_v1.9.0_2.3.0_2612221755",
+  "shareType": "folder",
+  "expire": "永久",
+  "uploadedAt": "2026-12-24 14:52:34",
+  "notes": "2026-12-24 首版分发：App v1.9.0 + 适配包 2.3.0（国服 2.3.0 · 137 个文件）。新用户装好 APK 后按「首次使用引导」3 步完成下载、导入与安装。",
+  "linkStatus": "ok",
+  "linkCheckedAt": "2026-12-24 14:52:35"
+ },
+ "dists": [
+  {
+   "name": "星塔小开关_v1.9.0_2.3.0_2612221755",
+   "appVersion": "1.9.0",
+   "versionCode": 15,
+   "appFile": "星塔小开关_v1.9.0.apk",
+   "appSize": 153531,
+   "appSha256": "de341e9cf7783c79f7c84bdc666fff6ec567ab616851c00b60ece24b7f6ece96",
+   "packVersion": "2.3.0_2612221755",
+   "gameVersion": "2.3.0",
+   "resVersion": "2612221755",
+   "packFile": "StellaSwitch_pack_2.3.0_2612221755.zip",
+   "packSize": 1901995855,
+   "packMd5": "7371f14090018fa6444c3074abf090e1",
+   "count": 137,
+   "deltaFile": "",
+   "fileCount": 4,
+   "size": 1902153146,
+   "url": "https://pan.quark.cn/s/b12e160a28a0",
+   "code": "S462",
+   "folder": "/星塔小开关/分发/星塔小开关_v1.9.0_2.3.0_2612221755",
+   "shareType": "folder",
+   "expire": "永久",
+   "uploadedAt": "2026-12-24 14:52:34",
+   "notes": "2026-12-24 首版分发：App v1.9.0 + 适配包 2.3.0（国服 2.3.0 · 137 个文件）。新用户装好 APK 后按「首次使用引导」3 步完成下载、导入与安装。",
+   "linkStatus": "ok",
+   "linkCheckedAt": "2026-12-24 14:52:35"
+  }
+ ]
 }
